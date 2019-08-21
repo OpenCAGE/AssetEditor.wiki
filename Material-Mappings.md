@@ -4,7 +4,7 @@ Alien: Isolation uses a material remapping system which allows the game's engine
 
 While the XML files that specify this remapping information aren't shipped with the final game, enough information is provided in the MATERIAL_MAPPINGS.PAK archive to recreate something similar, with the same functionality.
 
-AlienPAK produces an XML structured with a set of <map> elements, each with children <original> and <override> nodes. The <original> node must remain unedited, as this is the name of the material to be overridden. The <override> node then specifies the name of the new material, and can be edited to your requirements. The new material name MUST exist within the level, otherwise the textures required to produce the material will be missing, and cause a crash when the engine attempts to load it.
+AlienPAK produces an XML structured with a set of `<map>` elements, each with children `<original>` and `<override>` nodes. The `<original>` node must remain unedited, as this is the name of the material to be overridden. The `<override>` node then specifies the name of the new material, and can be edited to your requirements. The new material name MUST exist within the level, otherwise the textures required to produce the material will be missing, and cause a crash when the engine attempts to load it.
 
 ## To edit a material remapping configuration
 
