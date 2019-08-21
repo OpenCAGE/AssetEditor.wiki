@@ -1,5 +1,3 @@
-### THIS FUNCTIONALITY IS COMING IN ALIENPAK v0.2.7.0, AND IS NOT CURRENTLY IMPLEMENTED IN THE MASTER BUILD!
-
 Alien: Isolation uses a material remapping system which allows the game's engine to override the materials assigned to a model without editing the model itself.
 
 While the XML files that specify this remapping information aren't shipped with the final game, enough information is provided in the MATERIAL_MAPPINGS.PAK archive to recreate something similar, with the same functionality.
