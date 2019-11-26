@@ -9,7 +9,7 @@ AlienPAK can parse COMMANDS.PAK to allow you to view all script names, however t
 The COMMANDS.PAK header includes:
 * 12 bytes of unknown
 * Unknown int
-* Unknown int (relative to the number of entries)
+* Count of non-script entries (strings, integers, etc)
 * Unknown int
 * Count of script entries
 
