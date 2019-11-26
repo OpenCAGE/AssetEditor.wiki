@@ -13,23 +13,10 @@ The COMMANDS.PAK header includes:
 * Unknown int
 * Count of script entries
 
-The COMMANDS.PAK archive is broken in to a number of "blocks". These blocks contain compiled data from all scripts within the PAK.
-
-The blocks are:
-* 1 - Unknown
-* 2 - Strings (decreasing in length)
-* 3 - Unknown
-* 4 - Unknown
-* 5 - Unknown
-* 6 - Unknown
-* 7 - Integers (decreasing in value)
-* 8 - Unknown
-* 9 - Scripts
-* 10 - Unknown
-* 11 - Entry indexes (*4)
+The COMMANDS.PAK archive is broken in to three main blocks. The first block contains strings, integers, and other values used by scripts. The second block contains the scripts themselves, or at least some representation of them which can be read in by the Cathode engine. The third block contains offset values for all entries in the previous two blocks (divided by four).
 
 All scripts are listed with their names. The names of the scripts do not affect anything, and they are instead seemingly read by the game via a binary tagging system. Four unique bytes are assigned to every script, and this identifies them rather than the game reading the filename. A binary tag signifies the start and end of a script.
 
 More work needs to be done to understand the script format, as there seems to be a trend of repeating patterns in each. There also seems to be varying types, with FX scripts being similar to each-other, but different to logic scripts.
 
-Each script is also followed by 24 integers, some of which seem to relate to entity IDs. For example, assigning the a number from the CCTV camera script to an FX script causes the FX script to spawn a CCTV camera instead of the FX. It is possible that these numbers point to an offset or index in the PAK which links to the required data for the script (e.g. strings).
+Each script is also followed by 24 integers, some of which seem to relate to entity IDs. For example, assigning the a number from the CCTV camera script to an FX script causes the FX script to spawn a CCTV camera instead of the FX. It is possible that these numbers point to an offset or index in the PAK which links to the required data for the script (e.g. strings). Oddly these integers are messed up in the offset values found within the third block.
