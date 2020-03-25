@@ -21,4 +21,4 @@ As well as this, scripts have pointers within their list of reference pointers t
 
 There are varying internal lists and structures used per script, which is where the bulk of work is being placed - since a full understanding of this is required to be able to re-write the file for more advanced editing (such as adding new parameters or scripts).
 
-Logic low is controlled by a spaghetti of four-byte binary references used per script, and work continues to find reliable methods for parsing this.
+Logic flow is controlled by a spaghetti of four-byte binary references used per script, and work continues to find reliable methods for parsing this.
