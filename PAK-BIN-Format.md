@@ -9,3 +9,5 @@ This system is designed to allow Cathode to stream assets at runtime, rather tha
 Models and textures differ slightly in their header formats and so their PAK/BIN files are handled differently in AlienPAK rather than using a common parser.
 
 Work is being done to understand all entries in the headers of these archives.
+
+To optimise the content being loaded, models have different LODs which can be pulled to load at runtime, and textures have two variants: one being a low quality texture which is loaded persistenty through the lifetime of a level, and another which is a mipmapped texture loaded when its zone is active. These higher quality assets are brought in to render based on the player's distance to them.
