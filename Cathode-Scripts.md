@@ -7,7 +7,8 @@ Currently, AlienPAK can parse the COMMANDS.PAK file to load all script names, ho
 ## Current understanding of the format
 
 The COMMANDS.PAK header includes:
-* 12 bytes of unknown
+* The ID of the level's main flowgraph to start up.
+* The ID of the GLOBAL and PAUSEMENU flowgraphs.
 * Offset to start of non-script entry offset list
 * Count of non-script entries (strings, integers, etc)
 * Offset to start of script entry offset list
@@ -21,5 +22,7 @@ As well as this, scripts have pointers within their list of reference pointers t
 
 There are varying internal lists and structures used per script, which is where the bulk of work is being placed - since a full understanding of this is required to be able to re-write the file for more advanced editing (such as adding new parameters or scripts).
 
-Logic flow is controlled by a spaghetti of four-byte binary references used per script, and work continues to find reliable methods for parsing this. Below is a diagram manually placed together representing nodes in the script which controls the player's reaction to being set on fire...
+While COMMANDS.PAK is used in the Steam version of the game, COMMANDS.BIN is used in the Windows Store version. This is because the Steam build is 32-bit, and the Windows Store build is 64-bit: the 32-bit build is used on Xbox 360 and PS3, while the 64-bit version is used on PS4 and Xbox One. The Steam PC build utilises the 32-bit build, but is classified as "next-gen" in the flowgraph optimisations, making it an odd combination of the two. While COMMANDS.BIN holds more information and is "uncompressed", COMMANDS.PAK is where modding work is being focussed, as the Windows Store build is non-moddable.
+
+Logic flow in COMMANDS.PAK is controlled by a spaghetti of four-byte binary references used per script, and work continues to find reliable methods for parsing this. Below is a diagram manually placed together representing nodes in the script which controls the player's reaction to being set on fire...
 ![](https://pbs.twimg.com/media/EM6wFveXYAACoRK.png)
