@@ -28,4 +28,4 @@ Logic flow in COMMANDS.PAK is controlled by a spaghetti of four-byte binary refe
 ![](https://pbs.twimg.com/media/EM6wFveXYAACoRK.png)
 
 Here's a more up-to-date screenshot in a new-ish build of the WIP editor tool, showing the flowgraph for the start of mission 15 (M27_PT01)...
-![](https://pbs.twimg.com/media/Ebiq6IHXgAUgvmS?format=jpg&name=orig)
+[![](https://pbs.twimg.com/media/Ebiq6IHXgAUgvmS?format=jpg&name=orig)](https://twitter.com/MattFiler/status/1276958883920195585)
