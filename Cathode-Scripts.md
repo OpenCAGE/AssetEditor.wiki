@@ -26,3 +26,6 @@ While COMMANDS.PAK is used in the Steam version of the game, COMMANDS.BIN is use
 
 Logic flow in COMMANDS.PAK is controlled by a spaghetti of four-byte binary references used per script, and work continues to find reliable methods for parsing this. Below is a diagram manually placed together representing nodes in the script which controls the player's reaction to being set on fire...
 ![](https://pbs.twimg.com/media/EM6wFveXYAACoRK.png)
+
+Here's a more up-to-date screenshot in a new-ish build of the WIP editor tool, showing the flowgraph for the start of mission 15 (M27_PT01)...
+![](https://pbs.twimg.com/media/Ebiq6IHXgAUgvmS?format=jpg&name=orig)
