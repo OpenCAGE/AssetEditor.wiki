@@ -7,7 +7,7 @@ Currently, AlienPAK can parse the COMMANDS.PAK file to load all script names, ho
 ## Current understanding of the format
 
 The COMMANDS.PAK header includes:
-* The ID of the level's main flowgraph to start up.
+* The ID of the level's main flowgraph to start up (root).
 * The ID of the GLOBAL and PAUSEMENU flowgraphs.
 * Offset to start of non-script entry offset list
 * Count of non-script entries (strings, integers, etc)
